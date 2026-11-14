@@ -1,0 +1,8 @@
+datasets
+numpy
+pandas
+scikit-learn
+spacy
+ipykernel
+# Russian spaCy model (same as `python -m spacy download ru_core_news_sm`)
+ru_core_news_sm @ https://github.com/explosion/spacy-models/releases/download/ru_core_news_sm-3.8.0/ru_core_news_sm-3.8.0-py3-none-any.whl

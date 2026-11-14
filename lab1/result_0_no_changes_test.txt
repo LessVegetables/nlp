@@ -1,0 +1,13 @@
+                    precision    recall  f1-score   support
+
+     entertainment       0.82      0.47      0.60        19
+         geography       0.60      0.53      0.56        17
+            health       0.46      0.50      0.48        22
+          politics       0.78      0.83      0.81        30
+science/technology       0.70      0.76      0.73        51
+            sports       0.80      0.80      0.80        25
+            travel       0.63      0.65      0.64        40
+
+          accuracy                           0.68       204
+         macro avg       0.68      0.65      0.66       204
+      weighted avg       0.69      0.68      0.68       204

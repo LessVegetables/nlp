@@ -1,0 +1,16 @@
+
+CV f1_macro: 0.6565
+best params: {'cls__C': 100, 'cls__l1_ratio': 0, 'vectorizer__ngram_range': (1, 1)}
+                    precision    recall  f1-score   support
+
+     entertainment       0.80      0.44      0.57         9
+         geography       0.67      0.75      0.71         8
+            health       1.00      0.45      0.62        11
+          politics       0.77      0.71      0.74        14
+science/technology       0.61      0.80      0.69        25
+            sports       0.75      0.75      0.75        12
+            travel       0.59      0.65      0.62        20
+
+          accuracy                           0.68        99
+         macro avg       0.74      0.65      0.67        99
+      weighted avg       0.71      0.68      0.67        99
