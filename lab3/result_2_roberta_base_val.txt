@@ -1,0 +1,13 @@
+model: FacebookAI/roberta-base, symmetric: False
+threshold: 0.50
+accuracy: 0.9094
+F1 (duplicate): 0.8795
+
+               precision    recall  f1-score   support
+
+not_duplicate     0.9390    0.9161    0.9274     25545
+    duplicate     0.8619    0.8978    0.8795     14885
+
+     accuracy                         0.9094     40430
+    macro avg     0.9004    0.9070    0.9034     40430
+ weighted avg     0.9106    0.9094    0.9098     40430

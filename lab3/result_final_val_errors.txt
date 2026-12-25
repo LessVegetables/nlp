@@ -1,0 +1,55 @@
+                            ответ: не дубликат  ответ: дубликат
+на самом деле: не дубликат               23575             1970
+на самом деле: дубликат                   1245            13640
+
+Лишние дубликаты, всего 1970. Самые уверенные ошибки:
+  P(дубликат)=0.998
+    Q1: Can you suggest some good new year resolution's that anyone can implement for 2017 ?
+    Q2: What's your new year resolution for 2017?
+  P(дубликат)=0.998
+    Q1: If the Indian government announces to withdraw Rs. 500 and Rs. 1000 notes in a month what will be the impact of it on unaccounted (black) money in our economy?
+    Q2: Isn't it illogical to issue new Rs. 2000 notes while devaluing Rs. 1000 and 500 notes to curb black money by the Central Government of India?
+  P(дубликат)=0.998
+    Q1: How cold can the Gobi Desert get, and how do its average temperatures compare to the ones in the Gibson Desert?
+    Q2: How cold can the Gobi Desert get, and how do its average temperatures compare to the ones in other deserts?
+  P(дубликат)=0.998
+    Q1: Who won the second presidential debate: Trump or Clinton?
+    Q2: In your opinion who won (or performed better) in the Second Presidential Debates (held at University of Washington)?
+  P(дубликат)=0.997
+    Q1: "Why do Quora staff members mark question for ""needing improvement"" when the question was asked using proper English?"
+    Q2: Why is Quora trying to mark every other questions as needing improvement even if the details are given properly?
+  P(дубликат)=0.997
+    Q1: Is universe expanding because there is potential energy that transforms into kinetic energy all the time?
+    Q2: As universe expands without limit, dark/vacuum energies are created too so is the energy that can be created (potential energy/potentiality) infinite?
+  P(дубликат)=0.997
+    Q1: If the superfluid dark matter is what ripples when Galaxy clusters collide why wouldn't it be what waves in a double slit experiment?
+    Q2: Does superfluid DM ripple when galaxy clusters collide and wave in a double slit experiment even though physics is too screwed up to figure it out?
+  P(дубликат)=0.996
+    Q1: Will .2 grams of meth show up in a urine test 99 hours after consumed?
+    Q2: Does meth show on urine test the same day you use?
+
+Пропущенные дубликаты, всего 1245. Самые уверенные ошибки:
+  P(дубликат)=0.000
+    Q1: Are the majority of Muslims against terrorism?
+    Q2: Why are the majority of the recruits in ISRO non-Muslims? Is there a bias against Muslims?
+  P(дубликат)=0.000
+    Q1: How can one web-scrape a list of majors at every given university for further processing (preferably with metadata if possible)?
+    Q2: How can one web-scrape a list of drugs for further processing (preferably with metadata if possible)?
+  P(дубликат)=0.000
+    Q1: Is Adderall/Ritalin easily available in Bangalore, India?
+    Q2: Is Vyvanse available in India?
+  P(дубликат)=0.000
+    Q1: What are the alcoholic beverages that are popular in India?
+    Q2: Why isn’t the alcoholic beverage gin very popular in India?
+  P(дубликат)=0.000
+    Q1: What are the best smartphone apps for cars?
+    Q2: What are the best smartphone apps?
+  P(дубликат)=0.000
+    Q1: WhAt is yOuR oPiNiOn AboUt jAlLiKaTtu: : THAMILAN?
+    Q2: What is your opinion about Jallikattu in Tamil Nadu?
+  P(дубликат)=0.000
+    Q1: Which money sender doesn't need my credit card CVV number?
+    Q2: How do I find a cvv number on my credit card which I have not received yet?
+  P(дубликат)=0.000
+    Q1: What career advice would you give to someone who wants to become a accountant?
+    Q2: What career advice would you give to someone who wants to become a loan manager?

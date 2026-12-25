@@ -1,0 +1,13 @@
+model: microsoft/deberta-v3-base + FacebookAI/roberta-base, symmetric: True
+threshold: 0.50
+accuracy: 0.9206
+F1 (duplicate): 0.8944
+
+               precision    recall  f1-score   support
+
+not_duplicate     0.9485    0.9245    0.9363     25545
+    duplicate     0.8759    0.9138    0.8944     14885
+
+     accuracy                         0.9206     40430
+    macro avg     0.9122    0.9192    0.9154     40430
+ weighted avg     0.9217    0.9206    0.9209     40430

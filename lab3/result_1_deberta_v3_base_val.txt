@@ -1,0 +1,13 @@
+model: microsoft/deberta-v3-base, symmetric: False
+threshold: 0.50
+accuracy: 0.9188
+F1 (duplicate): 0.8919
+
+               precision    recall  f1-score   support
+
+not_duplicate     0.9465    0.9237    0.9349     25545
+    duplicate     0.8742    0.9103    0.8919     14885
+
+     accuracy                         0.9188     40430
+    macro avg     0.9104    0.9170    0.9134     40430
+ weighted avg     0.9199    0.9188    0.9191     40430
