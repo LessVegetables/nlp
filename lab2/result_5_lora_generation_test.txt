@@ -1,0 +1,18 @@
+model: Qwen/Qwen2.5-7B-Instruct
+accuracy: 0.8873
+macro F1: 0.8813
+weighted F1: 0.8867
+
+                    precision    recall  f1-score   support
+
+     entertainment     0.8235    0.7368    0.7778        19
+         geography     0.8947    1.0000    0.9444        17
+            health     0.8077    0.9545    0.8750        22
+          politics     0.9655    0.9333    0.9492        30
+science/technology     0.9200    0.9020    0.9109        51
+            sports     0.8400    0.8400    0.8400        25
+            travel     0.8947    0.8500    0.8718        40
+
+          accuracy                         0.8873       204
+         macro avg     0.8780    0.8881    0.8813       204
+      weighted avg     0.8887    0.8873    0.8867       204

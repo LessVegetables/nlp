@@ -1,0 +1,12 @@
+model: Qwen/Qwen2.5-7B-Instruct
+best LoRA epoch: 2
+
+                      accuracy         macro_f1         weighted_f1        
+split                     test     val     test     val        test     val
+experiment                                                                 
+0_baseline_qwen2        0.8000  0.7100   0.7800  0.6600      0.8000  0.6900
+1_zeroshot_generation   0.8284  0.8283   0.8232  0.8139      0.8286  0.8301
+2_zeroshot_scoring      0.8333  0.8283   0.8278  0.8139      0.8337  0.8301
+3_fewshot_scoring       0.8627  0.8788   0.8491  0.8780      0.8644  0.8801
+4_lora_scoring          0.8873  0.8788   0.8813  0.8706      0.8867  0.8792
+5_lora_generation       0.8873  0.8788   0.8813  0.8706      0.8867  0.8792
