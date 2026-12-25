@@ -1,3 +1,19 @@
 .DS_Store
+# navec word vectors (downloaded by lab1 notebook)
+*.tar
 # LoRA adapter saved by lab2 notebook (~150 MB)
 lab2/qwen_lora_sib200/
+# Python environments and notebook leftovers
+.venv/
+.ipynb_checkpoints/
+# Model weights and training checkpoints (they stay on the GPU server)
+checkpoint-*/
+lab3/quora-saved-model/
+lab4/astro_ner/
+*.safetensors
+*.bin
+*.pt
+*.pth
+# Notes for Claude, only needed on the Mac
+CLAUDE.md
+working_with_external_gpu_compute.md
