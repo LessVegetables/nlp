@@ -1,0 +1,56 @@
+experiment: 3_astrobert_seed43
+split: val (1366 texts, 447366 words)
+model: adsabs/astroBERT
+config: {"aug": null, "augment": false, "batch": 8, "epochs": 10, "lr": 3e-05, "max_len": 512, "model": "adsabs/astroBERT", "n_train": 1753, "n_val": 1366, "overlap": 128, "seed": 43, "warmup": 0.1, "weight_decay": 0.01}
+best epoch: 10 of 10
+  epoch 1: train loss 0.6736, val micro F1 0.7556
+  epoch 2: train loss 0.1007, val micro F1 0.7710
+  epoch 3: train loss 0.0633, val micro F1 0.8125
+  epoch 4: train loss 0.0436, val micro F1 0.8060
+  epoch 5: train loss 0.0314, val micro F1 0.8217
+  epoch 6: train loss 0.0230, val micro F1 0.8214
+  epoch 7: train loss 0.0158, val micro F1 0.8258
+  epoch 8: train loss 0.0120, val micro F1 0.8283
+  epoch 9: train loss 0.0094, val micro F1 0.8301
+  epoch 10: train loss 0.0075, val micro F1 0.8303
+
+micro F1: 0.8303
+macro F1: 0.6529
+
+                         precision    recall  f1-score   support
+
+                Archive     0.7658    0.7908    0.7781       153
+        CelestialObject     0.8818    0.9042    0.8928      2285
+  CelestialObjectRegion     0.4126    0.3933    0.4027       150
+        CelestialRegion     0.3689    0.4412    0.4018       102
+               Citation     0.9601    0.9778    0.9689      4820
+          Collaboration     0.7241    0.7941    0.7575       238
+      ComputingFacility     0.6941    0.7250    0.7092       360
+               Database     0.7121    0.7085    0.7103       199
+                Dataset     0.3788    0.4505    0.4115       222
+ EntityOfFutureInterest     0.3571    0.0962    0.1515        52
+                  Event     0.3158    0.3243    0.3200        37
+             Fellowship     0.6049    0.6810    0.6407       326
+                Formula     0.7816    0.8592    0.8185      1541
+                  Grant     0.7187    0.7664    0.7418      2834
+             Identifier     0.6154    0.5106    0.5581        94
+             Instrument     0.7913    0.7994    0.7953       683
+               Location     0.8511    0.8695    0.8602      1157
+                Mission     0.6168    0.6286    0.6226       105
+                  Model     0.4816    0.5198    0.5000      1412
+ObservationalTechniques     0.2609    0.1765    0.2105       102
+            Observatory     0.8737    0.8844    0.8790       735
+           Organization     0.8580    0.8893    0.8734      6054
+                 Person     0.9850    0.9862    0.9856      3267
+               Proposal     0.4286    0.4737    0.4500        76
+               Software     0.7014    0.7783    0.7379       839
+                 Survey     0.7530    0.7968    0.7743       620
+                    Tag     0.7660    0.6792    0.7200        53
+              Telescope     0.8293    0.8385    0.8339      1257
+            TextGarbage     0.0000    0.0000    0.0000        47
+                    URL     0.9657    0.9912    0.9783       227
+             Wavelength     0.7408    0.7710    0.7556      2869
+
+              micro avg     0.8161    0.8450    0.8303     32916
+              macro avg     0.6514    0.6615    0.6529     32916
+           weighted avg     0.8172    0.8450    0.8305     32916

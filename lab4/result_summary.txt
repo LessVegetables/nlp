@@ -1,0 +1,23 @@
+final model (selected on validation): 3_astrobert_seed43
+encoder: adsabs/astroBERT
+baseline val is empty: its 0.81 ignores words after 512 subtokens
+test is scored once, for the final model only
+
+                        micro_f1        macro_f1        precision        recall       
+split                       test    val     test    val      test    val   test    val
+experiment                                                                            
+0_baseline_xlmr           0.5921      -   0.4419      -    0.6842      - 0.5218      -
+1_xlmr_fixed_seed42            - 0.8183        - 0.6283         - 0.8084      - 0.8286
+1a_xlmr_first512_seed42        - 0.7250        - 0.5552         - 0.8107      - 0.6557
+2_roberta_base_seed42          - 0.8168        - 0.6210         - 0.8035      - 0.8306
+3_astrobert_seed42             - 0.8286        - 0.6520         - 0.8142      - 0.8435
+3_astrobert_seed43        0.8058 0.8303   0.6408 0.6529    0.8069 0.8161 0.8047 0.8450
+4_astrobert_aug_seed42         - 0.8230        - 0.6382         - 0.8112      - 0.8351
+4_astrobert_aug_seed43         - 0.8245        - 0.6481         - 0.8113      - 0.8381
+
+augmentation effect on validation:
+ seed   metric  без аугментации  с аугментацией  разница
+   42 micro_f1           0.8286          0.8230  -0.0056
+   43 micro_f1           0.8303          0.8245  -0.0058
+   42 macro_f1           0.6520          0.6382  -0.0137
+   43 macro_f1           0.6529          0.6481  -0.0048
